@@ -1,0 +1,90 @@
+
+
+*******************************************************************************
+Mon Nov 10 09:02:40 2025
+
+
+FIT:    data read from "timing.dat"
+        format = z
+        #datapoints = 8
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x) = a*x**2
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   a            
+   0 1.8764997522e+13   0.00e+00  1.53e+06    1.000000e+00
+   5 5.9187138684e-05  -1.49e-09  1.53e+01    2.454876e-08
+
+After 5 iterations the fit converged.
+final sum of squares of residuals : 5.91871e-05
+rel. change during last iteration : -1.48835e-14
+
+degrees of freedom    (FIT_NDF)                        : 7
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.0029078
+variance of residuals (reduced chisquare) = WSSR/ndf   : 8.45531e-06
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+a               = 2.45488e-08      +/- 6.713e-10    (2.734%)
+
+
+*******************************************************************************
+Mon Nov 10 09:08:08 2025
+
+
+FIT:    data read from "timing.dat"
+        format = z
+        #datapoints = 8
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x) = a*x**2
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   a            
+   0 1.8764997537e+13   0.00e+00  1.53e+06    1.000000e+00
+   5 2.8002871008e-05  -3.15e-09  1.53e+01    2.415115e-08
+
+After 5 iterations the fit converged.
+final sum of squares of residuals : 2.80029e-05
+rel. change during last iteration : -3.1458e-14
+
+degrees of freedom    (FIT_NDF)                        : 7
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 0.0020001
+variance of residuals (reduced chisquare) = WSSR/ndf   : 4.00041e-06
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+a               = 2.41512e-08      +/- 4.617e-10    (1.912%)
+
+
+*******************************************************************************
+Wed Nov 12 22:35:47 2025
+
+
+FIT:    data read from "timing.dat"
+        format = z
+        #datapoints = 8
+        residuals are weighted equally (unit weight)
+
+function used for fitting: f(x)
+	f(x) = a*x**2
+fitted parameters initialized with current variable values
+
+iter      chisq       delta/lim  lambda   a            
+   0 1.8764997348e+13   0.00e+00  1.53e+06    1.000000e+00
+   5 6.0398029815e-09  -1.46e-05  1.53e+01    2.917495e-08
+
+After 5 iterations the fit converged.
+final sum of squares of residuals : 6.0398e-09
+rel. change during last iteration : -1.4595e-10
+
+degrees of freedom    (FIT_NDF)                        : 7
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 2.9374e-05
+variance of residuals (reduced chisquare) = WSSR/ndf   : 8.62829e-10
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+a               = 2.91749e-08      +/- 6.781e-12    (0.02324%)
